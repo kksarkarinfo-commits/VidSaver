@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ======================  AdMob IDs  ======================
+    These are Google's official TEST IDs. They show "Test Ad" banners and earn nothing.
+
+    To earn money:
+      1. Create an account at https://admob.google.com
+      2. Apps -> Add app -> Android -> "not listed on a store" -> name it VidSaver
+      3. Copy the App ID   (looks like ca-app-pub-1234567890123456~1234567890)  -> admob_app_id
+      4. Ad units -> Add ad unit -> Banner -> copy the Ad unit ID
+                           (looks like ca-app-pub-1234567890123456/1234567890)  -> admob_banner_id
+      5. Rebuild the APK.
+
+    Never tap your own real ads - AdMob will ban the account.
+    =========================================================
+-->
+<resources>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+</resources>

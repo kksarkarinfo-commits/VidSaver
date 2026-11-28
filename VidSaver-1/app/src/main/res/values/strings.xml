@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">VidSaver</string>
+    <string name="subtitle">YouTube · Facebook · Instagram · TikTok · Threads</string>
+    <string name="hint_url">Paste video link</string>
+    <string name="paste">Paste</string>
+    <string name="clear_link">Clear link</string>
+    <string name="preview">Video preview</string>
+    <string name="play">Play</string>
+    <string name="preview_downloading">Downloading…</string>
+    <string name="preview_tap_to_play">Tap to play</string>
+    <string name="no_player">No app found to play this file</string>
+    <string name="video">Video (MP4)</string>
+    <string name="audio">Audio (MP3)</string>
+    <string name="video_quality">Video quality</string>
+    <string name="audio_quality">MP3 quality</string>
+    <string name="q_auto">Auto</string>
+    <string name="auto_download">Auto download</string>
+    <string name="download">Download</string>
+    <string name="cancel">Cancel</string>
+    <string name="details">Show error details</string>
+    <string name="details_title">Error details</string>
+    <string name="copy">Copy</string>
+    <string name="close">Close</string>
+    <string name="update">Update yt-dlp</string>
+    <string name="login_btn">Instagram login — for restricted reels</string>
+    <string name="login_done">Done</string>
+    <string name="login_ok">Instagram login saved ✓ Downloading again…</string>
+    <string name="login_not_yet">Not logged in yet.</string>
+    <string name="check_app_update">Check for app update</string>
+    <string name="update_available_title">New version %1$s available</string>
+    <string name="update_size">Size: %1$s MB</string>
+    <string name="update_now">Update now</string>
+    <string name="update_in_browser">Downloading the update… open it from the notification to install.</string>
+    <string name="later">Later</string>
+    <string name="up_to_date">You have the latest version (%1$s)</string>
+    <string name="update_check_failed">Couldn\'t check for updates. Check your internet.</string>
+    <string name="update_download_failed">Update download failed. Try again.</string>
+    <string name="company_name" translatable="false">KKsarkar</string>
+    <string name="made_by">A product of KKsarkar</string>
+    <!-- %1$d = current year, %2$s = version -->
+    <string name="copyright">© %1$d KKsarkar. All rights reserved.\nVidSaver v%2$s</string>
+    <string name="note">Files are saved in Download/VidSaver. Tip: in any app tap Share → VidSaver. Only download videos you own or have permission to save.</string>
+</resources>

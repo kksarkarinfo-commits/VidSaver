@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.VidSaver" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/brand_orange</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE2CC</item>
+        <item name="colorOnSecondaryContainer">#5A2400</item>
+    </style>
+</resources>

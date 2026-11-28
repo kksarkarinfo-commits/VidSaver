@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- iPhone: lets VidSaver save videos into Photos -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>VidSaver saves downloaded videos to your Photos.</string>
+	<!-- iPhone: shows downloads in Files › On My iPhone › VidSaver -->
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<!-- vidsaver://download?url=... (for an iPhone Shortcut in the Share sheet) -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.kksarkar.vidsaver</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>vidsaver</string>
+			</array>
+		</dict>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>
